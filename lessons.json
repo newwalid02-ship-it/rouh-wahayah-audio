@@ -1,0 +1,16 @@
+[
+  {
+    "book": "العبرانيين",
+    "bookSlug": "hebrews",
+    "slug": "preview-test",
+    "title": "اختبار الرفع",
+    "parts": [
+      {
+        "name": "part-00.mp3",
+        "url": "PLACEHOLDER",
+        "seconds": 4
+      }
+    ],
+    "createdAt": "2026-12-25T21:58:44.094Z"
+  }
+]
