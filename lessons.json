@@ -2525,7 +2525,7 @@
     "text": "سطر تجربة رقم 1\n\nفقرة تانية للتجربة.",
     "quiz": [],
     "order": 2,
-    "hidden": true,
+    "hidden": false,
     "videoUrl": "",
     "createdAt": "2026-12-26T17:45:48.387Z"
   }
