@@ -23,11 +23,5 @@
     "note": "دروسه لسه بتتجهّز",
     "soonNote": "قريبًا هتنزل — دراسة كاملة في الأناجيل الأربعة",
     "markImage": "/img/books/gospels.jpg"
-  },
-  {
-    "name": "كتاب تجريبي",
-    "slug": "zz-book",
-    "note": "تجربة",
-    "lessons": []
   }
 ]
