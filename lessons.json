@@ -2534,13 +2534,7 @@
     "bookSlug": "zz-test-book",
     "slug": "zz-video",
     "title": "zz درس فيديو",
-    "parts": [
-      {
-        "name": "part-00.mp3",
-        "url": "https://raw.githubusercontent.com/newwalid02-ship-it/rouh-wahayah-audio/main/audio/zz-video/part-00.mp3",
-        "seconds": 0
-      }
-    ],
+    "parts": [],
     "text": "درس تجربة بفيديو.",
     "quiz": [],
     "order": 3,
