@@ -2502,5 +2502,20 @@
     "createdAt": "2026-12-26T09:52:32.238558Z",
     "shareQuote": "ربنا مش ماشي معاك عشان يريّحك، ماشي معاك عشان يغيّرك — بس يكون هو راحتك.",
     "shareImage": "/quotes/hebrews-18-v2.jpg"
+  },
+  {
+    "book": "العبرانيين",
+    "bookSlug": "hebrews",
+    "slug": "tmp-merge-test2",
+    "title": "تجربة",
+    "parts": [],
+    "text": "نص",
+    "quiz": [],
+    "featuredQuote": "اقتباس تجربة",
+    "discuss": [
+      "سؤال"
+    ],
+    "shareImageCredit": "كريدت",
+    "createdAt": "2026-12-26T16:00:29.479Z"
   }
 ]
