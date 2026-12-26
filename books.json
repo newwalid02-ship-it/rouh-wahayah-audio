@@ -6,6 +6,13 @@
     "soonNote": "قريبًا هتنزل — رسالة الفرح في وسط الضيق"
   },
   {
+    "name": "دراسة في الأناجيل الأربعة",
+    "slug": "gospels-study",
+    "note": "دروسه لسه بتتجهّز",
+    "soonNote": "قريبًا هتنزل — دراسة كاملة في الأناجيل الأربعة",
+    "markImage": "/img/books/gospels.jpg"
+  },
+  {
     "name": "عبرانيين ١١ — أبطال الإيمان",
     "slug": "hebrews-11-faith",
     "note": "أربع تسجيلات على أصحاح ١١ — تدخل على أي تسجيل لوحده.",
@@ -15,13 +22,8 @@
       "hebrews-16",
       "hebrews-17",
       "hebrews-18"
-    ]
-  },
-  {
-    "name": "دراسة في الأناجيل الأربعة",
-    "slug": "gospels-study",
-    "note": "دروسه لسه بتتجهّز",
-    "soonNote": "قريبًا هتنزل — دراسة كاملة في الأناجيل الأربعة",
-    "markImage": "/img/books/gospels.jpg"
+    ],
+    "markImage": "/img/books/hebrews-11-faith.jpg",
+    "markCredit": "نقش جولتزيوس (القرن ١٦) — ملكية عامة، Wikimedia Commons"
   }
 ]
