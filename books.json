@@ -28,8 +28,6 @@
     "name": "كتاب تجريبي",
     "slug": "zz-book",
     "note": "تجربة",
-    "lessons": [
-      "zz-l1"
-    ]
+    "lessons": []
   }
 ]
