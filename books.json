@@ -38,7 +38,8 @@
     "ready": true,
     "hidden": false,
     "lessons": [
-      "zz-test-1"
+      "zz-test-1",
+      "zz-test-2"
     ]
   }
 ]
