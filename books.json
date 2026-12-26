@@ -36,6 +36,9 @@
     "markImage": "",
     "kind": "book",
     "ready": true,
-    "hidden": false
+    "hidden": false,
+    "lessons": [
+      "zz-test-1"
+    ]
   }
 ]
