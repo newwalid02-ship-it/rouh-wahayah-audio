@@ -139,7 +139,10 @@
    "مين محتاج يسمع منك إن الرجاء لسه موجود؟"
   ],
   "invite": "درس عن رسالة اتكتبت لناس خسرت كل حاجة، وبرضه كان عندها رجاء.",
-  "og": "/brand/og.jpg"
+  "og": "/brand/og.jpg",
+  "shareImage": "/quotes/hebrews-01.jpg",
+  "shareQuote": "الخلاص باب إنت مش بتقف عنده، لكن باب إنت تدخله. والبيت هو الميراث، والخلاص هو عمل المسيح، والبيت هو المسيح نفسه.",
+  "shareImageCredit": "خلفية: Radomianin — Wikimedia Commons، CC BY-SA 4.0"
  },
  {
   "book": "العبرانيين",
@@ -286,7 +289,10 @@
    "إيه اللي انت شايله ومش المفروض تشيله؟"
   ],
   "invite": "درس عن إن الله كلّمنا أخيرًا في ابنه، مش في فكرة.",
-  "og": "/brand/og.jpg"
+  "og": "/brand/og.jpg",
+  "shareImage": "/quotes/hebrews-02.jpg",
+  "shareQuote": "المسيح مش بيوصفلك ربنا، المسيح بيوريك ربنا.",
+  "shareImageCredit": "خلفية: Mary Mavier — Wikimedia Commons، CC BY-SA 4.0"
  },
  {
   "book": "العبرانيين",
@@ -433,7 +439,10 @@
    "إيه اللي محتاج تسيبه للكرسي وتبطّل تتحكم فيه؟"
   ],
   "invite": "درس بيرد على سؤال: ليه المسيح أعظم من الملائكة، وإيه يعني ده ليّا.",
-  "og": "/img/hebrews-03/og.jpg"
+  "og": "/img/hebrews-03/og.jpg",
+  "shareImage": "/quotes/hebrews-03.jpg",
+  "shareQuote": "إنت ابن بالتبني، مش ضيف على الباب. فإنت عايش جوه البيت ولا واقف برّه؟",
+  "shareImageCredit": "خلفية: Jebulon — Wikimedia Commons، CC0"
  },
  {
   "book": "العبرانيين",
@@ -580,7 +589,10 @@
    "مين الواحد اللي مستصعب إن المسيح مات عشانه؟"
   ],
   "invite": "درس بيرجع يسأل السؤال اللي كلنا بنهرب منه: إيه قيمة الإنسان؟",
-  "og": "/img/hebrews-04/og.jpg"
+  "og": "/img/hebrews-04/og.jpg",
+  "shareImage": "/quotes/hebrews-04.jpg",
+  "shareQuote": "حالتك مش هويتك. لو حاسس إنك بعيد، ده بيقول حاجة عن حالتك، مش عن مكانتك.",
+  "shareImageCredit": "خلفية: Ciara Ní Riain — Wikimedia Commons، CC BY-SA 4.0"
  },
  {
   "book": "العبرانيين",
@@ -722,7 +734,10 @@
    "مين محتاج تسمّيه أخوك ومش قادر؟"
   ],
   "invite": "درس عن رئيس خلاصنا اللي اتألم، وبقى أخونا، ومش مستحي بينا.",
-  "og": "/img/hebrews-05/og.jpg"
+  "og": "/img/hebrews-05/og.jpg",
+  "shareImage": "/quotes/hebrews-05.jpg",
+  "shareQuote": "الخوف هو سلاح إبليس. لما الخوف بيتمكن مننا، بيبني جوانا جدار من مفاهيم غلط عن الله.",
+  "shareImageCredit": "خلفية: Lindie Botes — Wikimedia Commons، CC0"
  },
  {
   "book": "العبرانيين",
@@ -879,7 +894,10 @@
    "إيه اللي بيتغير لما تعرف إن الراحة لسه قدامك؟"
   ],
   "invite": "درس عن المسيح الأعظم من موسى، والتحذير من قساوة القلب.",
-  "og": "/img/hebrews-06/og.jpg"
+  "og": "/img/hebrews-06/og.jpg",
+  "shareImage": "/quotes/hebrews-06.jpg",
+  "shareQuote": "الميراث مش حاجة المسيح يديهالك، الميراث هو المسيح نفسه.",
+  "shareImageCredit": "خلفية: Ciara Ní Riain — Wikimedia Commons، CC BY-SA 4.0"
  },
  {
   "book": "العبرانيين",
@@ -1021,7 +1039,10 @@
    "إيه اللي الكلمة قالته وانت مش عايز تسمعه؟"
   ],
   "invite": "درس عن الراحة اللي لسه باقية لشعب الله، وإنها مش بعد الموت بس.",
-  "og": "/img/hebrews-07/og.jpg"
+  "og": "/img/hebrews-07/og.jpg",
+  "shareImage": "/quotes/hebrews-07.jpg",
+  "shareQuote": "الراحة مش مكافأة بعد التعب. الراحة هي اللي بتخليك تقدر تعيش وسط التعب.",
+  "shareImageCredit": "خلفية: Harry Tang — Wikimedia Commons، CC0"
  },
  {
   "book": "العبرانيين",
@@ -1173,7 +1194,10 @@
    "إيه اللي محتاج تقوله ومش قايله؟"
   ],
   "invite": "درس عن رئيس الكهنة العظيم، وإن الطريق مفتوح طول الوقت.",
-  "og": "/img/hebrews-08/og.jpg"
+  "og": "/img/hebrews-08/og.jpg",
+  "shareImage": "/quotes/hebrews-08.jpg",
+  "shareQuote": "هو مش بيقولك أنا حاسس بيك، هو بيعيّط معاك قبل ما يعمل أي حاجة.",
+  "shareImageCredit": "خلفية: Joshua Sampson — Wikimedia Commons، CC BY 3.0"
  },
  {
   "book": "العبرانيين",
@@ -1315,7 +1339,10 @@
    "إيه الصعوبة اللي خلتك تفهم ناس كنت مش فاهمهم؟"
   ],
   "invite": "درس عن الكاهن اللي على رتبة ملكي صادق، والطاعة اللي اتعلّمها من الألم.",
-  "og": "/img/hebrews-09/og.jpg"
+  "og": "/img/hebrews-09/og.jpg",
+  "shareImage": "/quotes/hebrews-09.jpg",
+  "shareQuote": "الطاعة اللي بلا وجع غالبًا مش طاعة، دي راحة.",
+  "shareImageCredit": "خلفية: Roger Templeman — Wikimedia Commons، CC BY-SA 2.0"
  },
  {
   "book": "العبرانيين",
