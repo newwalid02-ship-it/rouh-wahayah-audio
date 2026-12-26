@@ -1,0 +1,23 @@
+[
+  {
+    "to": "/",
+    "label": "الرئيسية"
+  },
+  {
+    "to": "https://www.bible.com/ar/bible/14/HEB.1.AVDDV",
+    "label": "الكتاب المقدس",
+    "external": true
+  },
+  {
+    "to": "/hebrews",
+    "label": "الكتب"
+  },
+  {
+    "to": "/videos",
+    "label": "فيديوهات الخدمة"
+  },
+  {
+    "to": "/about",
+    "label": "من نحن"
+  }
+]
