@@ -1468,21 +1468,5 @@
     ],
     "invite": "درس عن الفرق بين اللبن والطعام القوي، وإزاي الحواس بتتدرب.",
     "og": "/img/hebrews-10/og.jpg"
-  },
-  {
-    "book": "تجربة",
-    "bookSlug": "test",
-    "slug": "test-upload",
-    "title": "تجربة رفع الصوت",
-    "parts": [
-      {
-        "name": "part-00.mp3",
-        "url": "https://raw.githubusercontent.com/newwalid02-ship-it/rouh-wahayah-audio/main/audio/test-upload/part-00.mp3",
-        "seconds": 600
-      }
-    ],
-    "text": "",
-    "quiz": [],
-    "createdAt": "2026-12-26T08:28:59.559Z"
   }
 ]
