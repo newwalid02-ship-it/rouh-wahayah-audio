@@ -1,11 +1,5 @@
 [
   {
-    "name": "فيلبي",
-    "slug": "philippians",
-    "note": "رسالة الفرح في وسط الضيق",
-    "soonNote": "قريبًا هتنزل — رسالة الفرح في وسط الضيق"
-  },
-  {
     "name": "دراسة في الأناجيل الأربعة",
     "slug": "gospels-study",
     "note": "دروسه لسه بتتجهّز",
@@ -25,5 +19,13 @@
     ],
     "markImage": "/img/books/hebrews-11-faith.jpg",
     "markCredit": "نقش جولتزيوس (القرن ١٦) — ملكية عامة، Wikimedia Commons"
+  },
+  {
+    "name": "فيلبي",
+    "slug": "philippians",
+    "note": "رسالة الفرح في وسط الضيق",
+    "soonNote": "قريبًا هتنزل — رسالة الفرح في وسط الضيق",
+    "markImage": "/img/books/philippians.jpg",
+    "markCredit": "أطلال فيلبي — CC0، Salwa Farwaneh Dameh، Wikimedia Commons"
   }
 ]
