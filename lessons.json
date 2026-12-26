@@ -2502,5 +2502,18 @@
     "createdAt": "2026-12-26T09:52:32.238558Z",
     "shareQuote": "ربنا مش ماشي معاك عشان يريّحك، ماشي معاك عشان يغيّرك — بس يكون هو راحتك.",
     "shareImage": "/quotes/hebrews-18-v2.jpg"
+  },
+  {
+    "book": "zz كتاب تجربة",
+    "bookSlug": "zz-test-book",
+    "slug": "zz-test-1",
+    "title": "zz درس تجربة واحد",
+    "parts": [],
+    "text": "سطر تجربة رقم 1\n\nفقرة تانية للتجربة.",
+    "quiz": [],
+    "order": 1,
+    "hidden": false,
+    "videoUrl": "",
+    "createdAt": "2026-12-26T17:45:48.387Z"
   }
 ]
