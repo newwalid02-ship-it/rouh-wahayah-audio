@@ -2506,19 +2506,6 @@
   {
     "book": "zz كتاب تجربة",
     "bookSlug": "zz-test-book",
-    "slug": "zz-test-2",
-    "title": "zz درس تجربة اتنين",
-    "parts": [],
-    "text": "سطر تجربة رقم 2\n\nفقرة تانية للتجربة.",
-    "quiz": [],
-    "order": 1,
-    "hidden": false,
-    "videoUrl": "",
-    "createdAt": "2026-12-26T17:45:52.587Z"
-  },
-  {
-    "book": "zz كتاب تجربة",
-    "bookSlug": "zz-test-book",
     "slug": "zz-test-1",
     "title": "zz درس تجربة واحد",
     "parts": [],
@@ -2528,5 +2515,18 @@
     "hidden": false,
     "videoUrl": "",
     "createdAt": "2026-12-26T17:45:48.387Z"
+  },
+  {
+    "book": "zz كتاب تجربة",
+    "bookSlug": "zz-test-book",
+    "slug": "zz-test-2",
+    "title": "zz درس تجربة اتنين",
+    "parts": [],
+    "text": "سطر تجربة رقم 2\n\nفقرة تانية للتجربة.",
+    "quiz": [],
+    "order": 1,
+    "hidden": false,
+    "videoUrl": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+    "createdAt": "2026-12-26T17:45:52.587Z"
   }
 ]
