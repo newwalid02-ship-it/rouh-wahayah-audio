@@ -27,20 +27,5 @@
     "soonNote": "قريبًا هتنزل — رسالة الفرح في وسط الضيق",
     "markImage": "/img/books/philippians.jpg",
     "markCredit": "أطلال فيلبي — CC0، Salwa Farwaneh Dameh، Wikimedia Commons"
-  },
-  {
-    "name": "zz كتاب تجربة",
-    "slug": "zz-test-book",
-    "note": "كتاب تجربة — هيتشال بعد الاختبار",
-    "soonNote": "",
-    "markImage": "",
-    "kind": "book",
-    "ready": true,
-    "hidden": false,
-    "lessons": [
-      "zz-test-2",
-      "zz-test-1",
-      "zz-video"
-    ]
   }
 ]
