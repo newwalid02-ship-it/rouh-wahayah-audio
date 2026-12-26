@@ -9,8 +9,8 @@
     "external": true
   },
   {
-    "to": "/hebrews",
-    "label": "الكتب"
+    "to": "/library",
+    "label": "مكتبة الدروس"
   },
   {
     "to": "/videos",
