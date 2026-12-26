@@ -1,24 +1,27 @@
 [
-  {
-    "name": "فيلبي",
-    "slug": "philippians",
-    "note": "رسالة الفرح في وسط الضيق"
-  },
-  {
-    "name": "عبرانيين ١١ — أبطال الإيمان",
-    "slug": "hebrews-11-faith",
-    "note": "أربع تسجيلات على أصحاح ١١ — تدخل على أي تسجيل لوحده.",
-    "kind": "series",
-    "lessons": [
-      "hebrews-15",
-      "hebrews-16",
-      "hebrews-17",
-      "hebrews-18"
-    ]
-  },
-  {
-    "name": "دراسة في الأناجيل الأربعة",
-    "slug": "gospels-study",
-    "note": "دروسه لسه بتتجهّز"
-  }
+ {
+  "name": "فيلبي",
+  "slug": "philippians",
+  "note": "رسالة الفرح في وسط الضيق",
+  "soonNote": "قريبًا هتنزل — رسالة الفرح في وسط الضيق"
+ },
+ {
+  "name": "عبرانيين ١١ — أبطال الإيمان",
+  "slug": "hebrews-11-faith",
+  "note": "أربع تسجيلات على أصحاح ١١ — تدخل على أي تسجيل لوحده.",
+  "kind": "series",
+  "lessons": [
+   "hebrews-15",
+   "hebrews-16",
+   "hebrews-17",
+   "hebrews-18"
+  ]
+ },
+ {
+  "name": "دراسة في الأناجيل الأربعة",
+  "slug": "gospels-study",
+  "note": "دروسه لسه بتتجهّز",
+  "soonNote": "قريبًا هتنزل — دراسة كاملة في الأناجيل الأربعة",
+  "markImage": "/img/books/gospels.jpg"
+ }
 ]
