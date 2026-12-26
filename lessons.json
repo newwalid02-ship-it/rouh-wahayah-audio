@@ -2511,7 +2511,7 @@
     "parts": [],
     "text": "سطر تجربة رقم 1\n\nفقرة تانية للتجربة.",
     "quiz": [],
-    "order": 1,
+    "order": 2,
     "hidden": false,
     "videoUrl": "",
     "createdAt": "2026-12-26T17:45:48.387Z"
@@ -2524,7 +2524,7 @@
     "parts": [],
     "text": "سطر تجربة رقم 2\n\nفقرة تانية للتجربة.",
     "quiz": [],
-    "order": 2,
+    "order": 1,
     "hidden": false,
     "videoUrl": "",
     "createdAt": "2026-12-26T17:45:52.587Z"
